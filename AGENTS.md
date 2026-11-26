@@ -26,12 +26,11 @@ fails, the fix is the code, never the test.
 - `src/` is ESM with `NodeNext` resolution: include `.js` extensions in relative
   imports. `app/` uses bundler resolution and extensionless imports.
 - Prefer `import type` for type-only imports.
-- Mirror the Vetinari agent console for UI work: Tailwind utility classes with the
-  shared CSS variables in `app/src/styles.css`, shadcn/ui "new-york" component
-  conventions in `app/src/presentation/shared/ui`, and lucide icons. The theme
-  tokens use the current shadcn Tailwind 4 format (`oklch(...)` in `:root`/`.dark`,
-  mapped in `@theme inline`), so generated themes paste in unchanged. Vetinari
-  still uses the older HSL-triplet format; do not copy its `styles.css` verbatim.
+- Use `@quinus-yj/vetinari-console-ui` v5 for the shared theme, app shell, layout,
+  and matching UI components. Import its `styles.css` once from
+  `app/src/styles.css`. Keep app-specific controls local when the package has no
+  equivalent, and keep the public enrollment app's styles isolated from the
+  backoffice.
 - Never hardcode a colour in a component. Use the semantic utilities
   (`bg-primary`, `text-muted-foreground`, `border-border`) so both themes follow.
 - Keep the layering in `app/src`: `domain` (types and pure helpers), `transport`

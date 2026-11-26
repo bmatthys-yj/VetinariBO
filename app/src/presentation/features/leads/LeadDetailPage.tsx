@@ -4,12 +4,12 @@ import { Link, useNavigate, useParams } from "@tanstack/react-router";
 import { useDeleteLead, useLead } from "../../../application/hooks/useLeads";
 import { formatTimestamp, leadName } from "../../../domain/lead";
 import { formatWorkshopDate, isUpcoming } from "../../../domain/workshop";
-import { Badge } from "../../shared/ui/Badge";
-import { Button, buttonVariants } from "../../shared/ui/Button";
-import { Card } from "../../shared/ui/Card";
-import { CardHeader } from "../../shared/layout/CardHeader";
-import { EmptyState } from "../../shared/layout/EmptyState";
-import { PageLayout } from "../../shared/layout/PageLayout";
+import { Badge } from "@quinus-yj/vetinari-console-ui";
+import { Button, buttonVariants } from "@quinus-yj/vetinari-console-ui";
+import { Card } from "@quinus-yj/vetinari-console-ui";
+import { CardHeader } from "@quinus-yj/vetinari-console-ui";
+import { EmptyState } from "@quinus-yj/vetinari-console-ui";
+import { PageLayout } from "@quinus-yj/vetinari-console-ui";
 import { CompanyCard } from "./CompanyCard";
 
 export function LeadDetailPage() {

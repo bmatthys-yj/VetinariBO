@@ -1,7 +1,7 @@
 import { Contact } from "lucide-react";
 import { useLeads } from "../../../application/hooks/useLeads";
-import { PageHeader } from "../../shared/layout/PageHeader";
-import { PageLayout } from "../../shared/layout/PageLayout";
+import { PageHeader } from "@quinus-yj/vetinari-console-ui";
+import { PageLayout } from "@quinus-yj/vetinari-console-ui";
 import { LeadsCard } from "./LeadsCard";
 
 export function LeadsPage() {

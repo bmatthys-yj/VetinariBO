@@ -33,6 +33,7 @@
     "@hono/node-server": "^1.14.0",
     "@hono/zod-validator": "^0.7.6",
     "@mastra/core": "1.65.0",
+    "@quinus-yj/vetinari-console-ui": "^5.0.0",
     "@quinus-yj/vetinari-provider-litellm": "0.0.1",
     "@quinus-yj/vetinari-runtime": "0.0.1",
     "@tailwindcss/vite": "^4.3.3",

@@ -4,12 +4,12 @@ import { useEnrollments, useDeleteEnrollment } from "../../../application/hooks/
 import { useWorkshop } from "../../../application/hooks/useWorkshops";
 import { formatWorkshopDate } from "../../../domain/workshop";
 import { enrollmentsCsvUrl } from "../../../transport/workshopsApi";
-import { Badge } from "../../shared/ui/Badge";
-import { Button, buttonVariants } from "../../shared/ui/Button";
-import { Card } from "../../shared/ui/Card";
-import { CardHeader } from "../../shared/layout/CardHeader";
-import { EmptyState } from "../../shared/layout/EmptyState";
-import { PageLayout } from "../../shared/layout/PageLayout";
+import { Badge } from "@quinus-yj/vetinari-console-ui";
+import { Button, buttonVariants } from "@quinus-yj/vetinari-console-ui";
+import { Card } from "@quinus-yj/vetinari-console-ui";
+import { CardHeader } from "@quinus-yj/vetinari-console-ui";
+import { EmptyState } from "@quinus-yj/vetinari-console-ui";
+import { PageLayout } from "@quinus-yj/vetinari-console-ui";
 import { PublicFormLink } from "./PublicFormLink";
 
 export function WorkshopDetailPage() {

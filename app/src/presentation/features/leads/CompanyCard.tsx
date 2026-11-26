@@ -4,9 +4,9 @@ import { useResearchLead } from "../../../application/hooks/useLeads";
 import type { CompanyProfile, LeadDetail } from "../../../domain/contracts";
 import { formatTimestamp, isResearchInProgress } from "../../../domain/lead";
 import { formatWorkshopDate } from "../../../domain/workshop";
-import { Button } from "../../shared/ui/Button";
-import { Card } from "../../shared/ui/Card";
-import { CardHeader } from "../../shared/layout/CardHeader";
+import { Button } from "@quinus-yj/vetinari-console-ui";
+import { Card } from "@quinus-yj/vetinari-console-ui";
+import { CardHeader } from "@quinus-yj/vetinari-console-ui";
 import { ResearchStatusBadge } from "./ResearchStatusBadge";
 
 /** Websites come from the model, so only plain http(s) links are made clickable. */

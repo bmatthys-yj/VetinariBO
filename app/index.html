@@ -6,7 +6,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VetinariBO</title>
     <script>
-      const theme = localStorage.getItem("vetinari-bo-theme");
+      const sharedKey = "vetinari-console-theme";
+      const legacyKey = "vetinari-bo-theme";
+      const savedTheme = localStorage.getItem(sharedKey);
+      const legacyTheme = localStorage.getItem(legacyKey);
+      const theme = savedTheme ?? legacyTheme;
+      if (
+        !savedTheme &&
+        (legacyTheme === "light" || legacyTheme === "dark" || legacyTheme === "system")
+      ) {
+        localStorage.setItem(sharedKey, legacyTheme);
+        localStorage.removeItem(legacyKey);
+      }
       const dark =
         theme === "dark" ||
         ((!theme || theme === "system") && matchMedia("(prefers-color-scheme: dark)").matches);
