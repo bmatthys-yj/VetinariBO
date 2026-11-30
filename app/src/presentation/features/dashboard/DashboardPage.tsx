@@ -8,10 +8,10 @@ import {
   totalSeats,
   upcomingWorkshops,
 } from "../../../domain/workshop";
-import { buttonVariants } from "../../shared/ui/Button";
-import { PageHeader } from "../../shared/layout/PageHeader";
-import { PageLayout } from "../../shared/layout/PageLayout";
-import { MetricCard } from "./MetricCard";
+import { MetricCard } from "@quinus-yj/vetinari-console-ui";
+import { buttonVariants } from "@quinus-yj/vetinari-console-ui";
+import { PageHeader } from "@quinus-yj/vetinari-console-ui";
+import { PageLayout } from "@quinus-yj/vetinari-console-ui";
 import { WorkshopsCard } from "../workshops/WorkshopsCard";
 
 export function DashboardPage() {

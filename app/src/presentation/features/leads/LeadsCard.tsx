@@ -2,11 +2,11 @@ import { Building2, CalendarDays } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import type { LeadSummary } from "../../../domain/contracts";
 import { leadCompanyName, leadName } from "../../../domain/lead";
-import { Badge } from "../../shared/ui/Badge";
-import { buttonVariants } from "../../shared/ui/Button";
-import { Card } from "../../shared/ui/Card";
-import { CardHeader } from "../../shared/layout/CardHeader";
-import { EmptyState } from "../../shared/layout/EmptyState";
+import { Badge } from "@quinus-yj/vetinari-console-ui";
+import { buttonVariants } from "@quinus-yj/vetinari-console-ui";
+import { Card } from "@quinus-yj/vetinari-console-ui";
+import { CardHeader } from "@quinus-yj/vetinari-console-ui";
+import { EmptyState } from "@quinus-yj/vetinari-console-ui";
 import { ResearchStatusBadge } from "./ResearchStatusBadge";
 
 export interface LeadsCardProps {

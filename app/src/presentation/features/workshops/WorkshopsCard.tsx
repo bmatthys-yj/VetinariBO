@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import type { Workshop } from "../../../domain/contracts";
-import { Badge } from "../../shared/ui/Badge";
-import { Card } from "../../shared/ui/Card";
-import { CardHeader } from "../../shared/layout/CardHeader";
-import { EmptyState } from "../../shared/layout/EmptyState";
+import { Badge } from "@quinus-yj/vetinari-console-ui";
+import { Card } from "@quinus-yj/vetinari-console-ui";
+import { CardHeader } from "@quinus-yj/vetinari-console-ui";
+import { EmptyState } from "@quinus-yj/vetinari-console-ui";
 import { WorkshopRow } from "./WorkshopRow";
 
 export interface WorkshopsCardProps {

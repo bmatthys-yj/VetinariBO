@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { RouterProvider } from "@tanstack/react-router";
 import { createAppRouter } from "./presentation/routes/router";
-import { ThemeProvider } from "./presentation/shared/theme/ThemeProvider";
+import { ThemeProvider } from "@quinus-yj/vetinari-console-ui";
 import "./styles.css";
 
 const rootElement = document.getElementById("root");

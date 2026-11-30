@@ -1,7 +1,7 @@
 import { Loader2 } from "lucide-react";
 import type { CompanyResearchStatus } from "../../../domain/contracts";
 import { isResearchInProgress, RESEARCH_STATUS_LABELS } from "../../../domain/lead";
-import { Badge, type BadgeProps } from "../../shared/ui/Badge";
+import { Badge, type BadgeProps } from "@quinus-yj/vetinari-console-ui";
 
 const VARIANTS: Record<CompanyResearchStatus, BadgeProps["variant"]> = {
   pending: "outline",

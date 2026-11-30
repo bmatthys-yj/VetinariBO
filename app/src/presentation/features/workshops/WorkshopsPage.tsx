@@ -1,7 +1,7 @@
 import { CalendarDays } from "lucide-react";
 import { useWorkshops } from "../../../application/hooks/useWorkshops";
-import { PageHeader } from "../../shared/layout/PageHeader";
-import { PageLayout } from "../../shared/layout/PageLayout";
+import { PageHeader } from "@quinus-yj/vetinari-console-ui";
+import { PageLayout } from "@quinus-yj/vetinari-console-ui";
 import { WorkshopForm } from "./WorkshopForm";
 import { WorkshopsCard } from "./WorkshopsCard";
 
